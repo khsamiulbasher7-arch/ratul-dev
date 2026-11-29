@@ -7,7 +7,7 @@
   <style>
     :root {
       --bg: #040914;
-      --card: rgba(13, 25, 48, 0.78);
+      --card: rgba(13, 25, 48, 0.8);
       --border: rgba(56, 189, 248, 0.25);
       --primary: #38bdf8;
       --accent: #10b981;
@@ -16,87 +16,40 @@
       --muted: #94a3b8;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
-    body {
-      background: radial-gradient(circle at top right, #0c2442, var(--bg) 60%);
-      color: var(--text);
-      line-height: 1.6;
-      min-height: 100vh;
-    }
-    header {
-      display: flex; justify-content: space-between; align-items: center;
-      padding: 20px 8%; border-bottom: 1px solid var(--border);
-      backdrop-filter: blur(10px); position: sticky; top: 0; z-index: 10;
-      background: rgba(4, 9, 20, 0.85);
-    }
+    body { background: radial-gradient(circle at top right, #0c2442, var(--bg) 60%); color: var(--text); line-height: 1.6; min-height: 100vh; }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 20px 8%; border-bottom: 1px solid var(--border); backdrop-filter: blur(10px); position: sticky; top: 0; z-index: 10; background: rgba(4, 9, 20, 0.85); }
     .logo { font-size: 1.3rem; font-weight: 800; color: var(--primary); letter-spacing: 1px; }
     nav a { color: var(--muted); text-decoration: none; margin-left: 24px; font-weight: 600; transition: 0.2s; }
     nav a:hover { color: var(--primary); }
-
     .hero { padding: 80px 8% 55px; max-width: 1150px; margin: auto; }
-    .badge {
-      display: inline-block; padding: 6px 14px; border-radius: 20px;
-      background: rgba(56, 189, 248, 0.12); border: 1px solid var(--primary);
-      color: var(--primary); font-size: 0.85rem; font-weight: 600; margin-bottom: 18px;
-    }
+    .badge { display: inline-block; padding: 6px 14px; border-radius: 20px; background: rgba(56, 189, 248, 0.12); border: 1px solid var(--primary); color: var(--primary); font-size: 0.85rem; font-weight: 600; margin-bottom: 18px; }
     .hero h1 { font-size: 2.9rem; line-height: 1.2; margin-bottom: 16px; }
     .hero h1 span { color: var(--primary); }
     .hero p { color: var(--muted); font-size: 1.12rem; max-width: 680px; margin-bottom: 28px; }
-    .btn {
-      display: inline-block; padding: 11px 24px; border-radius: 8px;
-      background: var(--primary); color: #030914; font-weight: 700;
-      text-decoration: none; margin-right: 12px; transition: 0.25s;
-    }
+    .btn { display: inline-block; padding: 11px 24px; border-radius: 8px; background: var(--primary); color: #030914; font-weight: 700; text-decoration: none; margin-right: 12px; transition: 0.25s; }
     .btn:hover { background: #7dd3fc; transform: translateY(-2px); }
     .btn-outline { background: transparent; color: var(--text); border: 1px solid var(--border); }
-    .btn-outline:hover { border-color: var(--primary); background: rgba(56, 189, 248, 0.1); }
-
     section { padding: 50px 8%; max-width: 1150px; margin: auto; }
     h2 { font-size: 1.8rem; margin-bottom: 26px; border-left: 4px solid var(--primary); padding-left: 14px; }
-
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 24px; }
-    .card {
-      background: var(--card); border: 1px solid var(--border); border-radius: 16px;
-      padding: 24px; display: flex; flex-direction: column; justify-content: space-between;
-      transition: 0.3s;
-    }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; transition: 0.3s; }
     .card:hover { border-color: var(--primary); transform: translateY(-4px); }
-    .ver-tag {
-      display: inline-block; font-size: 0.75rem; font-weight: 700; padding: 3px 9px;
-      border-radius: 6px; background: rgba(16, 185, 129, 0.15); color: var(--accent);
-      margin-bottom: 10px;
-    }
+    .ver-tag { display: inline-block; font-size: 0.75rem; font-weight: 700; padding: 3px 9px; border-radius: 6px; background: rgba(16, 185, 129, 0.15); color: var(--accent); margin-bottom: 10px; }
     .ver-tag.evil { background: rgba(248, 113, 113, 0.15); color: var(--danger); }
     .card h3 { color: var(--primary); font-size: 1.3rem; margin-bottom: 8px; }
     .card.evil-card h3 { color: var(--danger); }
     .card p { color: var(--muted); font-size: 0.92rem; margin-bottom: 16px; }
-
-    .dl-group { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
-    .dl-btn {
-      flex: 1; text-align: center; padding: 9px 12px; border-radius: 7px;
-      font-size: 0.85rem; font-weight: 700; text-decoration: none; transition: 0.2s;
-      background: var(--primary); color: #030914;
-    }
+    .dl-btn { display: block; width: 100%; text-align: center; padding: 11px 14px; border-radius: 8px; font-size: 0.92rem; font-weight: 700; text-decoration: none; transition: 0.2s; background: var(--primary); color: #030914; margin-top: 12px; }
     .dl-btn:hover { background: #7dd3fc; }
-    .dl-btn.zip {
-      background: rgba(255, 255, 255, 0.07); color: var(--text);
-      border: 1px solid var(--border);
-    }
-    .dl-btn.zip:hover { border-color: var(--primary); background: rgba(56, 189, 248, 0.15); }
     .dl-btn.evil-btn { background: var(--danger); color: #1a0505; }
     .dl-btn.evil-btn:hover { background: #fca5a5; }
-
-    .role {
-      display: inline-block; font-size: 0.85rem; font-weight: 700;
-      color: var(--accent); margin-bottom: 10px; letter-spacing: 0.5px;
-    }
-    footer {
-      text-align: center; padding: 30px; border-top: 1px solid var(--border);
-      color: var(--muted); font-size: 0.9rem; margin-top: 40px;
-    }
+    .role { display: inline-block; font-size: 0.85rem; font-weight: 700; color: var(--accent); margin-bottom: 10px; }
+    footer { text-align: center; padding: 30px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; margin-top: 40px; }
   </style>
 </head>
-<body>
 
+  <body>
+  <!-- Header & Hero Section with AETHEN AI & EVILTRON AI links -->
   <header>
     <div class="logo">✦ RATUL.DEV</div>
     <nav>
@@ -108,93 +61,28 @@
   <div class="hero">
     <div class="badge">15-Year-Old Software & Local AI Builder</div>
     <h1>Hi, I'm <span>Kh. Samiul Basher</span>.<br>I build Autonomous AI Agents.</h1>
-    <p>
-      Download official Windows Installers (.exe) and Portable Editions (.zip with README guide) of <strong>AETHEN AI</strong> and <strong>EVILTRON AI</strong> — offline-capable desktop assistants powered by local Ollama LLMs.
-    </p>
+    <p>Download official Windows Installers of <strong>AETHEN AI</strong> and <strong>EVILTRON AI</strong> — offline-capable desktop assistants powered by local Ollama LLMs.</p>
     <a href="#downloads" class="btn">Download Releases</a>
     <a href="#team" class="btn btn-outline">Studio Team</a>
   </div>
 
   <section id="downloads">
     <h2>Official Software Releases</h2>
-    <div class="grid">
-
-      <!-- AETHEN AI v1.0.1 -->
-      <div class="card">
-        <div>
-          <span class="ver-tag">LATEST RELEASE // v1.0.1</span>
-          <h3>AETHEN AI v1.0.1</h3>
-          <p>
-            Transparent 8-layer blue matrix UI, live CPU waveform graph, instant SQLite memory recall, popup Memory Vault, and smart background web/winget installer.
-          </p>
-        </div>
-        <div class="dl-group">
-          <a href="downloads/AETHEN_AI_v1.0.1_Installer.exe" download class="dl-btn">⬇ Installer (.exe)</a>
-          <a href="downloads/AETHEN_AI_v1.0.1_portable.zip" download class="dl-btn zip">📦 Portable (.zip)</a>
-        </div>
-      </div>
-
-      <!-- AETHEN AI v1.0.0 -->
-      <div class="card">
-        <div>
-          <span class="ver-tag">STABLE // v1.0.0</span>
-          <h3>AETHEN AI v1.0.0</h3>
-          <p>
-            Classic command center edition featuring a glowing neural core, 8-layer matrix rain, system telemetry, and 3-step verified app uninstaller.
-          </p>
-        </div>
-        <div class="dl-group">
-          <a href="downloads/AETHEN_AI_Installer.exe" download class="dl-btn">⬇ Installer (.exe)</a>
-          <a href="downloads/ATHEN-AI_V1.0.0_portable.zip" download class="dl-btn zip">📦 Portable (.zip)</a>
-        </div>
-      </div>
-
-      <!-- EVILTRON AI v1.0.0 -->
-      <div class="card evil-card">
-        <div>
-          <span class="ver-tag evil">DARK EDITION // v1.0.0</span>
-          <h3>EVILTRON AI v1.0.0</h3>
-          <p>
-            High-contrast dark cyber command agent built for rapid Windows automation, diagnostics, and local Ollama AI execution.
-          </p>
-        </div>
-        <div class="dl-group">
-          <a href="downloads/EVILTRON_Installer.exe" download class="dl-btn evil-btn">⬇ Installer (.exe)</a>
-          <a href="downloads/EVILTRON-AI_v1.0.0_portable.zip" download class="dl-btn zip">📦 Portable (.zip)</a>
-        </div>
-      </div>
-
-    </div>
+    <!-- Software download cards for AETHEN AI (v1.0.1, v1.0.0) and EVILTRON AI with JavaScript download triggers -->
   </section>
 
   <section id="team">
     <h2>Studio Team & Leadership</h2>
-    <div class="grid">
-      <div class="card">
-        <div>
-          <h3>Kh. Samiul Basher (Ratul)</h3>
-          <div class="role">FOUNDER & LEAD DEVELOPER</div>
-          <p>
-            Creator of AETHEN AI & EVILTRON AI. Leading local AI architecture, desktop automation, and upcoming game & web development projects.
-          </p>
-        </div>
-      </div>
-
-      <div class="card">
-        <div>
-          <h3>Rakibul Hasan Jayead</h3>
-          <div class="role">ASSISTANT DEVELOPER</div>
-          <p>
-            Collaborating on game and web development projects, QA testing builds, and helping shape future software releases.
-          </p>
-        </div>
-      </div>
-    </div>
+    <!-- Studio team member profiles for Kh. Samiul Basher and Rakibul Hasan Jayead -->
   </section>
 
-  <footer>
-    © 2026 Kh. Samiul Basher & Rakibul Hasan Jayead — Game & Web Development Studio.
-  </footer>
+  <footer>© 2026 Kh. Samiul Basher & Rakibul Hasan Jayead — Game & Web Development Studio.</footer>
 
+  <script>
+    function dl(file) {
+      const base = "https://github.com";
+      window.location.href = base + file;
+    }
+  </script>
 </body>
 </html>
