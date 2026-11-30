@@ -93,7 +93,7 @@
     Powered by <strong>Mr.Software Corporation</strong>. All rights reserved. • © 2026 Kh. Samiul Basher &amp; Rakibul Hasan Jayead.
   </footer>
 
-  <script>
+    <script>
     const releases = [
       { tag: "LATEST RELEASE // v1.0.1", title: "AETHEN AI v1.0.1", desc: "Transparent 8-layer blue matrix UI, live CPU waveform graph, instant SQLite memory recall, popup Memory Vault, and smart background web/winget installer.", sha: "0eab307b3d6214056175202a26848df928ed0bb44fd362f2f6009705b29cfc88", file: "AETHEN_AI_v1.0.1_Installer.exe", evil: false },
       { tag: "STABLE // v1.0.0", title: "AETHEN AI v1.0.0", desc: "Classic command center edition featuring a glowing neural core, 8-layer matrix rain, system telemetry, and 3-step verified app uninstaller.", sha: "d5a40827802a55702acadf1cdf89305d65555ba651e09a979b3ffc4047aad632", file: "AETHEN_AI_Installer.exe", evil: false },
@@ -104,9 +104,7 @@
     releases.forEach(r => {
       const c = document.createElement("div");
       c.className = r.evil ? "card evil-card" : "card";
-      c.innerHTML = `<div><span class="${r.evil ? "ver-tag evil" : "ver-tag"}">${r.tag}</span><h3>${r.title}</h3><p>${r.desc}</p><div class="sha">SHA-256: ${r.sha}</div></div><button class="${r.evil ? "dl-btn evil-btn" : "dl-btn"}" onclick="window.location.href='${base}${r.file}'">⬇ Installer (.exe)</button>`;
+      c.innerHTML = `<div><span class="${r.evil ? "ver-tag evil" : "ver-tag"}">${r.tag}</span><h3>${r.title}</h3><p>${r.desc}</p><div class="sha">SHA-256: ${r.sha}</div></div><button class="${r.evil ? "dl-btn evil-btn" : "dl-btn"}" onclick="window.open('${base}${r.file}', '_blank')">⬇ Installer (.exe)</button>`;
       box.appendChild(c);
     });
   </script>
-</body>
-</html>
