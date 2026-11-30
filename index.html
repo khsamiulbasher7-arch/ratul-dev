@@ -5,14 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kh. Samiul Basher | AI & Software Developer</title>
   <link rel="icon" type="image/png" href="ai_logo.png" />
+  <meta property="og:image" content="https://github.io" />
   <style>
     :root { --bg: #040914; --card: rgba(13, 25, 48, 0.78); --border: rgba(56, 189, 248, 0.25); --primary: #38bdf8; --accent: #10b981; --danger: #f87171; --gold: #f59e0b; --text: #f1f5f9; --muted: #94a3b8; }
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
     body { background: radial-gradient(circle at top right, #0c2442, var(--bg) 60%); color: var(--text); line-height: 1.6; min-height: 100vh; }
     header { display: flex; justify-content: space-between; align-items: center; padding: 18px 8%; border-bottom: 1px solid var(--border); backdrop-filter: blur(10px); position: sticky; top: 0; z-index: 10; background: rgba(4, 9, 20, 0.88); }
     .logo { display: flex; align-items: center; gap: 12px; font-size: 1.25rem; font-weight: 800; color: var(--primary); letter-spacing: 1px; }
-    .logo img { height: 38px; border-radius: 8px; background: #fff; padding: 2px; }
-    .logo small { display: block; font-size: 0.72rem; color: var(--gold); letter-spacing: 0.5px; }
+    .logo img { height: 40px; border-radius: 8px; background: #fff; padding: 2px; }
+    .logo small { display: block; font-size: 0.72rem; color: var(--gold); letter-spacing: 0.4px; }
     nav a { color: var(--muted); text-decoration: none; margin-left: 24px; font-weight: 600; transition: 0.2s; }
     nav a:hover { color: var(--primary); }
     .hero { padding: 80px 8% 55px; max-width: 1150px; margin: auto; }
@@ -32,12 +33,12 @@
     .ver-tag.evil { background: rgba(248, 113, 113, 0.15); color: var(--danger); }
     .card h3 { color: var(--primary); font-size: 1.3rem; margin-bottom: 8px; }
     .card.evil-card h3 { color: var(--danger); }
-    .card p { color: var(--muted); font-size: 0.92rem; margin-bottom: 16px; }
-    .dl-group { display: flex; gap: 10px; margin-top: 12px; }
-    .dl-btn { flex: 1; padding: 10px 12px; border: none; border-radius: 7px; font-size: 0.85rem; font-weight: 700; cursor: pointer; background: var(--primary); color: #030914; }
+    .card p { color: var(--muted); font-size: 0.92rem; margin-bottom: 14px; }
+    .sha { font-family: monospace; font-size: 0.72rem; color: #64748b; word-break: break-all; background: rgba(0,0,0,0.25); padding: 6px 8px; border-radius: 6px; margin-bottom: 14px; }
+    .dl-btn { width: 100%; padding: 11px 14px; border: none; border-radius: 8px; font-size: 0.92rem; font-weight: 700; cursor: pointer; transition: 0.2s; background: var(--primary); color: #030914; }
     .dl-btn:hover { background: #7dd3fc; }
-    .dl-btn.zip { background: rgba(255, 255, 255, 0.08); color: var(--text); border: 1px solid var(--border); }
     .dl-btn.evil-btn { background: var(--danger); color: #1a0505; }
+    .dl-btn.evil-btn:hover { background: #fca5a5; }
     .role { display: inline-block; font-size: 0.85rem; font-weight: 700; color: var(--accent); margin-bottom: 10px; }
     footer { text-align: center; padding: 30px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; margin-top: 40px; }
   </style>
@@ -45,7 +46,7 @@
 <body>
   <header>
     <div class="logo">
-      <img src="ai_logo.png" alt="Logo" />
+      <img src="ai_logo.png" alt="AI Logo" />
       <div>RATUL.DEV<small>Powered by Mr.Software Corporation</small></div>
     </div>
     <nav>
@@ -58,7 +59,7 @@
   <div class="hero">
     <div class="badge">15-Year-Old Software &amp; Local AI Builder</div>
     <h1>Hi, I'm <span>Kh. Samiul Basher</span>.<br>I build Autonomous AI Agents.</h1>
-    <p>Download official Windows Installers and Portable Editions of <strong>AETHEN AI</strong> and <strong>EVILTRON AI</strong> — offline-capable desktop assistants powered by local Ollama LLMs.</p>
+    <p>Download official Windows Installers (.exe) of <strong>AETHEN AI</strong> and <strong>EVILTRON AI</strong> — offline-capable desktop assistants powered by local Ollama LLMs.</p>
     <a href="#downloads" class="btn">Download Releases</a>
     <a href="#team" class="btn btn-outline">Studio Team</a>
   </div>
@@ -93,17 +94,17 @@
   </footer>
 
   <script>
-    const items = [
-      { tag: "LATEST RELEASE // v1.0.1", title: "AETHEN AI v1.0.1", desc: "Transparent 8-layer blue matrix UI, live CPU waveform graph, instant SQLite memory recall, and smart background installer.", f1: "AETHEN_AI_v1.0.1_Installer.exe", f2: "AETHEN_AI_v1.0.1_portable.zip", evil: false },
-      { tag: "STABLE // v1.0.0", title: "AETHEN AI v1.0.0", desc: "Classic command center edition featuring a glowing neural core, 8-layer matrix rain, system telemetry, and 3-step verified app uninstaller.", f1: "AETHEN_AI_Installer.exe", f2: "ATHEN-AI_V1.0.0_portable.zip", evil: false },
-      { tag: "DARK EDITION // v1.0.0", title: "EVILTRON AI v1.0.0", desc: "High-contrast dark cyber command agent built for rapid Windows automation, diagnostics, and local Ollama AI execution.", f1: "EVILTRON_Installer.exe", f2: "EVILTRON-AI_v1.0.0_portable.zip", evil: true }
+    const releases = [
+      { tag: "LATEST RELEASE // v1.0.1", title: "AETHEN AI v1.0.1", desc: "Transparent 8-layer blue matrix UI, live CPU waveform graph, instant SQLite memory recall, popup Memory Vault, and smart background web/winget installer.", sha: "0eab307b3d6214056175202a26848df928ed0bb44fd362f2f6009705b29cfc88", file: "AETHEN_AI_v1.0.1_Installer.exe", evil: false },
+      { tag: "STABLE // v1.0.0", title: "AETHEN AI v1.0.0", desc: "Classic command center edition featuring a glowing neural core, 8-layer matrix rain, system telemetry, and 3-step verified app uninstaller.", sha: "d5a40827802a55702acadf1cdf89305d65555ba651e09a979b3ffc4047aad632", file: "AETHEN_AI_Installer.exe", evil: false },
+      { tag: "DARK EDITION // v1.0.0", title: "EVILTRON AI v1.0.0", desc: "High-contrast dark cyber command agent built for rapid Windows automation, diagnostics, and local Ollama AI execution.", sha: "4b31480ab31c606c0321ff492f415e782c5031426bf1797c10e2cca75010048c", file: "EVILTRON_Installer.exe", evil: true }
     ];
     const base = "https://github.com";
     const box = document.getElementById("cards");
-    items.forEach(x => {
+    releases.forEach(r => {
       const c = document.createElement("div");
-      c.className = x.evil ? "card evil-card" : "card";
-      c.innerHTML = `<div><span class="${x.evil ? "ver-tag evil" : "ver-tag"}">${x.tag}</span><h3>${x.title}</h3><p>${x.desc}</p></div><div class="dl-group"><button class="${x.evil ? "dl-btn evil-btn" : "dl-btn"}" onclick="location.href='${base}${x.f1}'">⬇ Installer</button><button class="dl-btn zip" onclick="location.href='${base}${x.f2}'">📦 Portable</button></div>`;
+      c.className = r.evil ? "card evil-card" : "card";
+      c.innerHTML = `<div><span class="${r.evil ? "ver-tag evil" : "ver-tag"}">${r.tag}</span><h3>${r.title}</h3><p>${r.desc}</p><div class="sha">SHA-256: ${r.sha}</div></div><button class="${r.evil ? "dl-btn evil-btn" : "dl-btn"}" onclick="window.location.href='${base}${r.file}'">⬇ Installer (.exe)</button>`;
       box.appendChild(c);
     });
   </script>
