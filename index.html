@@ -3,23 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AETHEN & EVILTRON AI | Powered by Mr.Software</title>
+  <title>Kh. Samiul Basher | AI & Software Developer</title>
   <link rel="icon" type="image/png" href="ai_logo.png" />
   <style>
-    :root { --bg: #040914; --card: rgba(13, 25, 48, 0.82); --border: rgba(56, 189, 248, 0.28); --primary: #38bdf8; --gold: #f59e0b; --accent: #10b981; --danger: #f87171; --text: #f1f5f9; --muted: #94a3b8; }
+    :root { --bg: #040914; --card: rgba(13, 25, 48, 0.78); --border: rgba(56, 189, 248, 0.25); --primary: #38bdf8; --accent: #10b981; --danger: #f87171; --gold: #f59e0b; --text: #f1f5f9; --muted: #94a3b8; }
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
     body { background: radial-gradient(circle at top right, #0c2442, var(--bg) 60%); color: var(--text); line-height: 1.6; min-height: 100vh; }
-    header { display: flex; justify-content: space-between; align-items: center; padding: 18px 8%; border-bottom: 1px solid var(--border); backdrop-filter: blur(10px); position: sticky; top: 0; z-index: 10; background: rgba(4, 9, 20, 0.9); }
-    .logo { display: flex; align-items: center; gap: 12px; font-size: 1.2rem; font-weight: 800; color: var(--primary); letter-spacing: 0.5px; }
-    .logo img { height: 40px; border-radius: 8px; background: #fff; padding: 2px; }
-    .logo small { display: block; font-size: 0.72rem; color: var(--gold); font-weight: 700; }
-    nav a { color: var(--muted); text-decoration: none; margin-left: 22px; font-weight: 600; transition: 0.2s; }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 18px 8%; border-bottom: 1px solid var(--border); backdrop-filter: blur(10px); position: sticky; top: 0; z-index: 10; background: rgba(4, 9, 20, 0.88); }
+    .logo { display: flex; align-items: center; gap: 12px; font-size: 1.25rem; font-weight: 800; color: var(--primary); letter-spacing: 1px; }
+    .logo img { height: 38px; border-radius: 8px; background: #fff; padding: 2px; }
+    .logo small { display: block; font-size: 0.72rem; color: var(--gold); letter-spacing: 0.5px; }
+    nav a { color: var(--muted); text-decoration: none; margin-left: 24px; font-weight: 600; transition: 0.2s; }
     nav a:hover { color: var(--primary); }
     .hero { padding: 80px 8% 55px; max-width: 1150px; margin: auto; }
     .badge { display: inline-block; padding: 6px 14px; border-radius: 20px; background: rgba(56, 189, 248, 0.12); border: 1px solid var(--primary); color: var(--primary); font-size: 0.85rem; font-weight: 600; margin-bottom: 18px; }
-    .hero h1 { font-size: 2.8rem; line-height: 1.2; margin-bottom: 16px; }
+    .hero h1 { font-size: 2.9rem; line-height: 1.2; margin-bottom: 16px; }
     .hero h1 span { color: var(--primary); }
-    .hero p { color: var(--muted); font-size: 1.1rem; max-width: 680px; margin-bottom: 28px; }
+    .hero p { color: var(--muted); font-size: 1.12rem; max-width: 680px; margin-bottom: 28px; }
     .btn { display: inline-block; padding: 11px 24px; border-radius: 8px; background: var(--primary); color: #030914; font-weight: 700; text-decoration: none; margin-right: 12px; transition: 0.25s; }
     .btn:hover { background: #7dd3fc; transform: translateY(-2px); }
     .btn-outline { background: transparent; color: var(--text); border: 1px solid var(--border); }
@@ -33,8 +33,10 @@
     .card h3 { color: var(--primary); font-size: 1.3rem; margin-bottom: 8px; }
     .card.evil-card h3 { color: var(--danger); }
     .card p { color: var(--muted); font-size: 0.92rem; margin-bottom: 16px; }
-    .dl-btn { width: 100%; padding: 11px 14px; border: none; border-radius: 8px; font-size: 0.92rem; font-weight: 700; cursor: pointer; background: var(--primary); color: #030914; margin-top: 10px; }
+    .dl-group { display: flex; gap: 10px; margin-top: 12px; }
+    .dl-btn { flex: 1; padding: 10px 12px; border: none; border-radius: 7px; font-size: 0.85rem; font-weight: 700; cursor: pointer; background: var(--primary); color: #030914; }
     .dl-btn:hover { background: #7dd3fc; }
+    .dl-btn.zip { background: rgba(255, 255, 255, 0.08); color: var(--text); border: 1px solid var(--border); }
     .dl-btn.evil-btn { background: var(--danger); color: #1a0505; }
     .role { display: inline-block; font-size: 0.85rem; font-weight: 700; color: var(--accent); margin-bottom: 10px; }
     footer { text-align: center; padding: 30px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; margin-top: 40px; }
@@ -43,8 +45,8 @@
 <body>
   <header>
     <div class="logo">
-      <img src="ai_logo.png" alt="AI Logo" />
-      <div>AETHEN &amp; EVILTRON<small>Powered by Mr.Software Corporation</small></div>
+      <img src="ai_logo.png" alt="Logo" />
+      <div>RATUL.DEV<small>Powered by Mr.Software Corporation</small></div>
     </div>
     <nav>
       <a href="#downloads">Downloads</a>
@@ -54,22 +56,56 @@
   </header>
 
   <div class="hero">
-    <div class="badge">MR.SOFTWARE AI DIVISION</div>
-    <h1>Autonomous <span>Local AI Agents</span> for Windows.</h1>
-    <p>Download official Windows Installers and Portable Editions of <strong>AETHEN AI</strong> and <strong>EVILTRON AI</strong>.</p>
+    <div class="badge">15-Year-Old Software &amp; Local AI Builder</div>
+    <h1>Hi, I'm <span>Kh. Samiul Basher</span>.<br>I build Autonomous AI Agents.</h1>
+    <p>Download official Windows Installers and Portable Editions of <strong>AETHEN AI</strong> and <strong>EVILTRON AI</strong> — offline-capable desktop assistants powered by local Ollama LLMs.</p>
     <a href="#downloads" class="btn">Download Releases</a>
     <a href="#team" class="btn btn-outline">Studio Team</a>
   </div>
 
   <section id="downloads">
     <h2>Official Software Releases</h2>
+    <div class="grid" id="cards"></div>
+  </section>
+
+  <section id="team">
+    <h2>Studio Team &amp; Leadership</h2>
     <div class="grid">
-      <!-- AETHEN AI v1.0.1, v1.0.0 and EVILTRON AI v1.0.0 cards with direct Installer and Portable download buttons -->
+      <div class="card">
+        <div>
+          <h3>Kh. Samiul Basher (Ratul)</h3>
+          <div class="role">FOUNDER &amp; LEAD DEVELOPER</div>
+          <p>Creator of AETHEN AI &amp; EVILTRON AI. Leading local AI architecture, desktop automation, and upcoming game &amp; web development projects.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <h3>Rakibul Hasan Jayead</h3>
+          <div class="role">ASSISTANT DEVELOPER</div>
+          <p>Collaborating on game and web development projects, QA testing builds, and helping shape future software releases.</p>
+        </div>
+      </div>
     </div>
   </section>
 
   <footer>
-    Powered by <strong>Mr.Software Corporation</strong>. All rights reserved. • © 2026.
+    Powered by <strong>Mr.Software Corporation</strong>. All rights reserved. • © 2026 Kh. Samiul Basher &amp; Rakibul Hasan Jayead.
   </footer>
+
+  <script>
+    const items = [
+      { tag: "LATEST RELEASE // v1.0.1", title: "AETHEN AI v1.0.1", desc: "Transparent 8-layer blue matrix UI, live CPU waveform graph, instant SQLite memory recall, and smart background installer.", f1: "AETHEN_AI_v1.0.1_Installer.exe", f2: "AETHEN_AI_v1.0.1_portable.zip", evil: false },
+      { tag: "STABLE // v1.0.0", title: "AETHEN AI v1.0.0", desc: "Classic command center edition featuring a glowing neural core, 8-layer matrix rain, system telemetry, and 3-step verified app uninstaller.", f1: "AETHEN_AI_Installer.exe", f2: "ATHEN-AI_V1.0.0_portable.zip", evil: false },
+      { tag: "DARK EDITION // v1.0.0", title: "EVILTRON AI v1.0.0", desc: "High-contrast dark cyber command agent built for rapid Windows automation, diagnostics, and local Ollama AI execution.", f1: "EVILTRON_Installer.exe", f2: "EVILTRON-AI_v1.0.0_portable.zip", evil: true }
+    ];
+    const base = "https://github.com";
+    const box = document.getElementById("cards");
+    items.forEach(x => {
+      const c = document.createElement("div");
+      c.className = x.evil ? "card evil-card" : "card";
+      c.innerHTML = `<div><span class="${x.evil ? "ver-tag evil" : "ver-tag"}">${x.tag}</span><h3>${x.title}</h3><p>${x.desc}</p></div><div class="dl-group"><button class="${x.evil ? "dl-btn evil-btn" : "dl-btn"}" onclick="location.href='${base}${x.f1}'">⬇ Installer</button><button class="dl-btn zip" onclick="location.href='${base}${x.f2}'">📦 Portable</button></div>`;
+      box.appendChild(c);
+    });
+  </script>
 </body>
 </html>
